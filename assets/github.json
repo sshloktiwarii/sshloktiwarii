@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "total": 955,
+ "total": 965,
  "days": [
   [
    "2025-12-14",
@@ -1854,11 +1854,11 @@
   ],
   [
    "2026-12-19",
-   2,
-   1
+   12,
+   2
   ]
  ],
- "repos": 8,
+ "repos": 9,
  "stars": {
   "AgentVault": 0,
   "Sentinel": 0,
@@ -1867,9 +1867,15 @@
   "quorum": 0,
   "sshloktiwarii": 0,
   "VerciLumn": 0,
-  "shloks-portfolio": 0
+  "shloks-portfolio": 0,
+  "mcpguard": 0
  },
  "languages": [
+  [
+   "Go",
+   426658,
+   "#00ADD8"
+  ],
   [
    "Rust",
    367539,
@@ -1889,11 +1895,6 @@
    "TypeScript",
    296407,
    "#3178c6"
-  ],
-  [
-   "Go",
-   235800,
-   "#00ADD8"
   ],
   [
    "HTML",
@@ -1932,7 +1933,7 @@
   ],
   [
    "Makefile",
-   400,
+   647,
    "#427819"
   ]
  ]
