@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "total": 1010,
+ "total": 1014,
  "days": [
   [
    "2025-12-28",
@@ -1829,8 +1829,8 @@
   ],
   [
    "2026-12-28",
-   0,
-   0
+   4,
+   1
   ]
  ],
  "repos": 9,
@@ -1843,12 +1843,12 @@
   "sshloktiwarii": 0,
   "VerciLumn": 0,
   "shloks-portfolio": 0,
-  "mcpguard": 0
+  "mcp-guard": 0
  },
  "languages": [
   [
    "Go",
-   476377,
+   476404,
    "#00ADD8"
   ],
   [
